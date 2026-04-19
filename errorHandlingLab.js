@@ -7,6 +7,6 @@ function safeDivide(a, b) {
 try {
     console.log("Result: " + safeDivide(10, 0));
 } catch (error) {
-    console.error(error.message);
+    console.error("Error encountered: " + error.message);
 
 }
