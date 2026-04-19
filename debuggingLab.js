@@ -5,7 +5,7 @@ function greetUser(name) {
  
 function divideNumbers(a, b) {
     // Incorrect conditional: using assignment instead of comparison
-    if (b = 0) {  
+    if (b === 0) {  //for strict equality check
         return "Cannot divide by zero";
     }
     return a / b;
