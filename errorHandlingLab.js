@@ -5,7 +5,8 @@ function safeDivide(a, b) {
     return a / b;
 }
 try {
-    console.log("Result: " + safeDivide(10, 0));
+    let result = safeDivide(10, 2);
+    console.log("Result: " + result);
 } catch (error) {
     console.error("Error encountered: " + error.message);
 
