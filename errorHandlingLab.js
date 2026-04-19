@@ -1,7 +1,10 @@
 function safeDivide(a, b) {
     if (b === 0) { // Check if divisible by zero
-        throw new Error("Division by zero is not allowed.");
+       try { throw new Error("Division by zero is not allowed.");
+       } catch (error) {
+           return error.message;
+       }
     }
     return a / b;
 }
-console.log(safeDivide(10, 0));
+console.log("Result: " + safeDivide(10, 0));
